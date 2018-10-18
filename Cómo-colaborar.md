@@ -7,7 +7,7 @@
 Asegúrate de tener Ruby instalado; versión actual: ruby 2.5.1p57 (2018-03-29 revision 63029):
 ruby --version
 
-## Como colaborar
+## Cómo colaborar
 
 1. Cuando haya descargado el repositorio, asegúrate de hacer un git pull, así tendrá tu versión del repositorio actualizado con los cambios de los demás compañeros.
 
